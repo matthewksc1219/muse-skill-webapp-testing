@@ -1,0 +1,5 @@
+name: webapp_testing
+title: Web App 本機測試 Webapp Testing
+description: 用 Playwright 測試本機 Web App：功能驗證、介面除錯、截圖同瀏覽器日誌，交付前實測唔靠估。
+category: Testing
+include_in_prompt: true
